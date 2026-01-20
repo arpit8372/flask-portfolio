@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arpit Awasthi | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Arpit<span>.</span></a>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Arpit Awasthi</h1>
+            <h3>And I'm a <span>Python Developer</span></h3>
+            <p>I specialize in building agentic AI projects, chatbots, and automating complex workflows using LangChain and Python.</p>
+            
+            <div class="social-media">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/arpit-awasthi-67125b227/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61585295674007" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+            <a href="{{ url_for('static', filename='Arpit_Awasthi_CV.pdf') }}" class="btn" download>Download CV</a>
+        </div>
+
+        <div class="home-img">
+            <img src="{{ url_for('static', filename='arpit.jpg') }}" alt="Arpit Awasthi">
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Services</span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <i class="fas fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Creating robust backends with Flask and interactive frontends.</p>
+            </div>
+            <div class="services-box">
+                <i class="fas fa-robot"></i>
+                <h3>AI & Chatbots</h3>
+                <p>Developing intelligent agents and custom LLM applications.</p>
+            </div>
+            <div class="services-box">
+                <i class="fas fa-project-diagram"></i>
+                <h3>Automation</h3>
+                <p>Automating business operations and technical workflows.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="projects">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="{{ url_for('static', filename='RAGBOT.jpg') }}" alt="Professor Bot">
+                <div class="portfolio-layer">
+                    <h4>Professor RAG Bot</h4>
+                    <p>Python & LangChain based educational bot.</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="{{ url_for('static', filename='N8N.png') }}" alt="n8n Automation"> 
+                <div class="portfolio-layer">
+                    <h4>n8n Automation</h4>
+                    <p>Workflow automation using n8n and Python.</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+        
+        <div class="contact-container">
+            <div class="contact-text">
+                <h2>Let's Work Together</h2>
+                <p>Agar aapke paas koi project hai ya aap mujhse AI Agents aur Flask automation ke baare mein baat karna chahte hain, toh seedha WhatsApp par message karein!</p>
+            </div>
+
+            <div class="whatsapp-box">
+                <a href="https://wa.me/919696001296" target="_blank" class="btn whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
